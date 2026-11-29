@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T01:51:52.997Z",
+  "lastUpdated": "2026-11-29T09:51:07.022Z",
   "astronauts": {
     "count": 15,
     "people": [
@@ -96,10 +96,10 @@
     ]
   },
   "nextLaunch": {
-    "name": "Long March 6C | Unknown Payload",
+    "name": "Long March 6C | 4 satellites",
     "windowStart": "2026-11-29T03:46:00Z",
     "provider": "China Aerospace Science and Technology Corporation",
-    "slug": "long-march-6c-unknown-payload",
+    "slug": "long-march-6c-4-satellites",
     "infoURLs": [],
     "vidURLs": []
   }
