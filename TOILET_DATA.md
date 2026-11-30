@@ -1,23 +1,24 @@
 # ISS Toilet Telemetry
 
 <!-- Machine-readable data — do not edit manually -->
-<!-- TANK_LEVEL: 59.0 -->
-<!-- LAST_UPDATED: 2026-11-30T09:26:16Z -->
-<!-- LAST_FLUSH: 2026-11-29T09:51:01Z -->
-<!-- PREV_TANK_LEVEL: 50.0 -->
+<!-- TANK_LEVEL: 17.0 -->
+<!-- LAST_UPDATED: 2026-11-30T22:49:32Z -->
+<!-- LAST_FLUSH: 2026-11-30T22:49:32Z -->
+<!-- PREV_TANK_LEVEL: 59.0 -->
 
 ## Current Status
 
 | Metric | Value |
 |---|---|
-| Tank Level | 59.0% |
-| Last Updated | 2026-11-30 09:26:16 UTC |
-| Last Flush Detected | 2026-11-29 09:51:01 UTC |
+| Tank Level | 17.0% |
+| Last Updated | 2026-11-30 22:49:32 UTC |
+| Last Flush Detected | 2026-11-30 22:49:32 UTC |
 
 ## Recent History
 
 | Time (UTC) | Event | Change |
 |---|---|---|
+| 2026-11-30 22:49:32 | Flush detected | 59.0% → 17.0% |
 | 2026-11-29 09:51:01 | Flush detected | 25.0% → 14.0% |
 | 2026-11-29 01:51:52 | Flush detected | 66.0% → 25.0% |
 | 2026-11-27 22:20:03 | Flush detected | 47.0% → 12.0% |
@@ -67,4 +68,3 @@
 | 2026-10-15 21:40:36 | Flush detected | 68.0% → 12.0% |
 | 2026-09-14 00:27:21 | Flush detected | 34.0% → 13.0% |
 | 2026-09-13 22:32:10 | Flush detected | 59.0% → 34.0% |
-| 2026-09-13 20:19:24 | Flush detected | 66.0% → 59.0% |

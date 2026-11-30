@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T09:26:24.365Z",
+  "lastUpdated": "2026-11-30T22:49:39.220Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,19 +78,17 @@
     ]
   },
   "nextLaunch": {
-    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-    "windowStart": "2026-11-29T15:47:23Z",
+    "name": "Falcon 9 Block 5 | USSF-380",
+    "windowStart": "2026-11-30T02:26:00Z",
     "provider": "SpaceX",
-    "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
+    "slug": "falcon-9-block-5-ussf-380",
     "infoURLs": [
-      "https://www.spacex.com/launches/ng25"
+      "https://www.spacex.com/launches/ussf380"
     ],
     "vidURLs": [
-      "https://www.youtube.com/watch?v=p60kliiJUTs",
-      "https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-launch/",
-      "https://x.com/i/broadcasts/2gqOaJVRyzQolq",
-      "https://www.youtube.com/watch?v=qroRtpNHVFU",
-      "https://www.youtube.com/watch?v=wp27QzrSj1s"
+      "https://www.youtube.com/watch?v=6l2g2CgK1nM",
+      "https://www.youtube.com/watch?v=IwYSJ4ne7GM",
+      "https://x.com/i/broadcasts/2ybQqgpAAEJmBB"
     ]
   }
 }
