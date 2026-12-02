@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T11:28:18.104Z",
+  "lastUpdated": "2026-12-02T09:19:19.421Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,10 +78,10 @@
     ]
   },
   "nextLaunch": {
-    "name": "Kinetica 1 | Tiangang Group 01",
-    "windowStart": "2026-12-01T01:38:00Z",
-    "provider": "CAS Space",
-    "slug": "kinetica-1-tiangang-group-01",
+    "name": "Kuaizhou 11 | Unknown Payload",
+    "windowStart": "2026-12-02T11:48:00Z",
+    "provider": "ExPace",
+    "slug": "kuaizhou-11-unknown-payload",
     "infoURLs": [],
     "vidURLs": []
   }
