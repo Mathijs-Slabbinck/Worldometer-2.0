@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T09:19:19.421Z",
+  "lastUpdated": "2026-12-03T11:53:44.199Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,10 +78,10 @@
     ]
   },
   "nextLaunch": {
-    "name": "Kuaizhou 11 | Unknown Payload",
+    "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
     "windowStart": "2026-12-02T11:48:00Z",
     "provider": "ExPace",
-    "slug": "kuaizhou-11-unknown-payload",
+    "slug": "kuaizhou-11-dear-6-dear-11",
     "infoURLs": [],
     "vidURLs": []
   }
