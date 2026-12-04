@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T07:31:06.046Z",
+  "lastUpdated": "2026-12-04T16:25:08.210Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -86,6 +86,9 @@
       "https://www.spacex.com/launches/mdachorus"
     ],
     "vidURLs": [
+      "https://www.youtube.com/watch?v=jH1r8hpNY78",
+      "https://www.youtube.com/watch?v=Mn8S3YsgJXU",
+      "https://www.youtube.com/watch?v=95gIKH_Bk4A",
       "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
     ]
   }
