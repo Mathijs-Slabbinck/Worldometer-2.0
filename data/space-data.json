@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T11:53:44.199Z",
+  "lastUpdated": "2026-12-04T07:31:06.046Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,11 +78,15 @@
     ]
   },
   "nextLaunch": {
-    "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
-    "windowStart": "2026-12-02T11:48:00Z",
-    "provider": "ExPace",
-    "slug": "kuaizhou-11-dear-6-dear-11",
-    "infoURLs": [],
-    "vidURLs": []
+    "name": "Falcon 9 Block 5 | CHORUS",
+    "windowStart": "2026-12-04T12:55:00Z",
+    "provider": "SpaceX",
+    "slug": "falcon-9-block-5-chorus",
+    "infoURLs": [
+      "https://www.spacex.com/launches/mdachorus"
+    ],
+    "vidURLs": [
+      "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
+    ]
   }
 }

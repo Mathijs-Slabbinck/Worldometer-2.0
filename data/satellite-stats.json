@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-03T11:53:44.129Z",
+  "lastUpdated": "2026-12-04T07:31:05.965Z",
   "overview": {
     "totalLaunched": 71514,
     "payloads": 28498,
-    "inOrbit": 35638,
-    "decayed": 35876,
+    "inOrbit": 35637,
+    "decayed": 35877,
     "launchFailures": 524,
     "partialFailures": 34
   },
@@ -29,8 +29,8 @@
   },
   "debris": {
     "total": 35961,
-    "inOrbit": 12543,
-    "decayed": 23418,
+    "inOrbit": 12542,
+    "decayed": 23419,
     "active": 0
   },
   "unknown": {
