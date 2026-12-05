@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T04:36:45.040Z",
+  "lastUpdated": "2026-12-05T13:46:41.841Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,18 +78,16 @@
     ]
   },
   "nextLaunch": {
-    "name": "Falcon 9 Block 5 | CHORUS",
-    "windowStart": "2026-12-04T12:55:00Z",
+    "name": "Falcon 9 Block 5 | NROL-132",
+    "windowStart": "2026-12-05T19:48:00Z",
     "provider": "SpaceX",
-    "slug": "falcon-9-block-5-chorus",
+    "slug": "falcon-9-block-5-nrol-132",
     "infoURLs": [
-      "https://www.spacex.com/launches/mdachorus"
+      "https://www.spacex.com/launches/nrol132"
     ],
     "vidURLs": [
-      "https://www.youtube.com/watch?v=jH1r8hpNY78",
-      "https://www.youtube.com/watch?v=Mn8S3YsgJXU",
-      "https://www.youtube.com/watch?v=95gIKH_Bk4A",
-      "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
+      "https://www.youtube.com/watch?v=ojZZHkUU55g",
+      "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
     ]
   }
 }
