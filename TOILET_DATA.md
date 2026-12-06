@@ -1,17 +1,17 @@
 # ISS Toilet Telemetry
 
 <!-- Machine-readable data — do not edit manually -->
-<!-- TANK_LEVEL: 56.0 -->
-<!-- LAST_UPDATED: 2026-12-05T21:42:35Z -->
+<!-- TANK_LEVEL: 60.0 -->
+<!-- LAST_UPDATED: 2026-12-06T02:46:43Z -->
 <!-- LAST_FLUSH: 2026-12-04T23:25:45Z -->
-<!-- PREV_TANK_LEVEL: 32.0 -->
+<!-- PREV_TANK_LEVEL: 56.0 -->
 
 ## Current Status
 
 | Metric | Value |
 |---|---|
-| Tank Level | 56.0% |
-| Last Updated | 2026-12-05 21:42:35 UTC |
+| Tank Level | 60.0% |
+| Last Updated | 2026-12-06 02:46:43 UTC |
 | Last Flush Detected | 2026-12-04 23:25:45 UTC |
 
 ## Recent History
