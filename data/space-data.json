@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T01:24:51.266Z",
+  "lastUpdated": "2026-12-07T10:14:36.414Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -86,6 +86,8 @@
       "https://www.spacex.com/launches/oneweblaunch21"
     ],
     "vidURLs": [
+      "https://www.youtube.com/watch?v=oREOOdFlpJ8",
+      "https://www.youtube.com/watch?v=AR5Vge3Cf48",
       "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
     ]
   }
