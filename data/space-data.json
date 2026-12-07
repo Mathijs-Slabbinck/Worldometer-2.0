@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T19:27:09.214Z",
+  "lastUpdated": "2026-12-07T01:24:51.266Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,17 +78,15 @@
     ]
   },
   "nextLaunch": {
-    "name": "Falcon 9 Block 5 | NROL-132",
-    "windowStart": "2026-12-05T19:48:00Z",
+    "name": "Falcon 9 Block 5 | OneWeb 21",
+    "windowStart": "2026-12-07T15:50:00Z",
     "provider": "SpaceX",
-    "slug": "falcon-9-block-5-nrol-132",
+    "slug": "falcon-9-block-5-oneweb-21",
     "infoURLs": [
-      "https://www.spacex.com/launches/nrol132"
+      "https://www.spacex.com/launches/oneweblaunch21"
     ],
     "vidURLs": [
-      "https://www.youtube.com/watch?v=z-838WHey7A",
-      "https://www.youtube.com/watch?v=616dSPCHYio",
-      "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
+      "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
     ]
   }
 }
