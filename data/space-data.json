@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T09:50:48.008Z",
+  "lastUpdated": "2026-12-08T21:44:46.202Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,17 +78,11 @@
     ]
   },
   "nextLaunch": {
-    "name": "Falcon 9 Block 5 | OneWeb 21",
-    "windowStart": "2026-12-07T15:50:00Z",
-    "provider": "SpaceX",
-    "slug": "falcon-9-block-5-oneweb-21",
-    "infoURLs": [
-      "https://www.spacex.com/launches/oneweblaunch21"
-    ],
-    "vidURLs": [
-      "https://www.youtube.com/watch?v=-vXedsRcBMI",
-      "https://www.youtube.com/watch?v=AR5Vge3Cf48",
-      "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
-    ]
+    "name": "Long March 4B | Unknown Payload",
+    "windowStart": "2026-12-09T23:19:00Z",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "slug": "long-march-4b-unknown-payload",
+    "infoURLs": [],
+    "vidURLs": []
   }
 }

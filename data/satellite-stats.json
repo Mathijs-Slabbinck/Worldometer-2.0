@@ -1,36 +1,36 @@
 {
-  "lastUpdated": "2026-12-08T09:50:47.941Z",
+  "lastUpdated": "2026-12-08T21:44:46.148Z",
   "overview": {
     "totalLaunched": 71523,
     "payloads": 28506,
-    "inOrbit": 35631,
-    "decayed": 35892,
+    "inOrbit": 35620,
+    "decayed": 35903,
     "launchFailures": 524,
     "partialFailures": 34
   },
   "payloads": {
     "total": 28506,
-    "inOrbit": 20642,
-    "decayed": 7864,
-    "active": 17586
+    "inOrbit": 20635,
+    "decayed": 7871,
+    "active": 17578
   },
   "starlink": {
     "total": 13050,
-    "inOrbit": 11172,
-    "decayed": 1878,
-    "active": 11171,
+    "inOrbit": 11166,
+    "decayed": 1884,
+    "active": 11165,
     "launchFailures": 1
   },
   "rocketBodies": {
     "total": 6938,
-    "inOrbit": 2440,
-    "decayed": 4498,
+    "inOrbit": 2439,
+    "decayed": 4499,
     "active": 1
   },
   "debris": {
     "total": 35961,
-    "inOrbit": 12541,
-    "decayed": 23420,
+    "inOrbit": 12538,
+    "decayed": 23423,
     "active": 0
   },
   "unknown": {
