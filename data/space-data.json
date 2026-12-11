@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T09:34:18.700Z",
+  "lastUpdated": "2026-12-11T02:54:04.132Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,10 +78,10 @@
     ]
   },
   "nextLaunch": {
-    "name": "Long March 4B | Yaogan 56-22 to 27",
-    "windowStart": "2026-12-09T23:19:00Z",
+    "name": "Long March 4B | Unknown Payload",
+    "windowStart": "2026-12-11T03:03:00Z",
     "provider": "China Aerospace Science and Technology Corporation",
-    "slug": "long-march-4b-yaogan-56-22-to-27",
+    "slug": "long-march-4b-unknown-payload",
     "infoURLs": [],
     "vidURLs": []
   }
