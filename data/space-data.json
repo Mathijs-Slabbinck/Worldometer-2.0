@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T19:00:01.608Z",
+  "lastUpdated": "2026-12-12T10:03:37.630Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,10 +78,10 @@
     ]
   },
   "nextLaunch": {
-    "name": "Long March 4B | Unknown Payload",
-    "windowStart": "2026-12-11T03:03:00Z",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "slug": "long-march-4b-unknown-payload",
+    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+    "windowStart": "2026-12-11T06:00:00Z",
+    "provider": "Russian Space Forces",
+    "slug": "angara-12-kosmos-unknown-payload",
     "infoURLs": [],
     "vidURLs": []
   }
