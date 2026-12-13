@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T01:59:58.698Z",
+  "lastUpdated": "2026-12-13T15:51:21.705Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,11 +78,17 @@
     ]
   },
   "nextLaunch": {
-    "name": "Electron | BlackSky Gen-3 6",
-    "windowStart": "2026-12-13T12:15:00Z",
-    "provider": "Rocket Lab",
-    "slug": "electron-blacksky-gen-3-6",
-    "infoURLs": [],
-    "vidURLs": []
+    "name": "Falcon 9 Block 5 | USSF-321",
+    "windowStart": "2026-12-14T00:11:00Z",
+    "provider": "SpaceX",
+    "slug": "falcon-9-block-5-ussf-321",
+    "infoURLs": [
+      "https://www.spacex.com/launches/ussf321"
+    ],
+    "vidURLs": [
+      "https://www.youtube.com/watch?v=UBjU6bTe1iw",
+      "https://www.youtube.com/watch?v=xLMwPl33QMU",
+      "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
+    ]
   }
 }
