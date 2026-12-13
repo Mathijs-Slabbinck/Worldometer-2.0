@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T10:03:37.630Z",
+  "lastUpdated": "2026-12-13T01:59:58.698Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,10 +78,10 @@
     ]
   },
   "nextLaunch": {
-    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-    "windowStart": "2026-12-11T06:00:00Z",
-    "provider": "Russian Space Forces",
-    "slug": "angara-12-kosmos-unknown-payload",
+    "name": "Electron | BlackSky Gen-3 6",
+    "windowStart": "2026-12-13T12:15:00Z",
+    "provider": "Rocket Lab",
+    "slug": "electron-blacksky-gen-3-6",
     "infoURLs": [],
     "vidURLs": []
   }
