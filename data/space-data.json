@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T01:38:35.287Z",
+  "lastUpdated": "2026-12-15T20:53:42.876Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,18 +78,11 @@
     ]
   },
   "nextLaunch": {
-    "name": "Falcon 9 Block 5 | USSF-321",
-    "windowStart": "2026-12-14T00:11:00Z",
-    "provider": "SpaceX",
-    "slug": "falcon-9-block-5-ussf-321",
-    "infoURLs": [
-      "https://www.spacex.com/launches/ussf321"
-    ],
-    "vidURLs": [
-      "https://www.youtube.com/watch?v=XZOgRpGg8hc",
-      "https://www.youtube.com/watch?v=7TI9xdmhjt0",
-      "https://www.youtube.com/watch?v=xLMwPl33QMU",
-      "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
-    ]
+    "name": "Kinetica 1 | Unknown Payload",
+    "windowStart": "2026-12-16T03:11:00Z",
+    "provider": "CAS Space",
+    "slug": "kinetica-1-unknown-payload",
+    "infoURLs": [],
+    "vidURLs": []
   }
 }

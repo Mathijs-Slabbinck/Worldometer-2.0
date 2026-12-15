@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-15T01:38:38.858Z",
-  "count": 15364,
+  "lastUpdated": "2026-12-15T20:53:46.196Z",
+  "count": 17799,
   "stats": {
-    "ads-b": 12966,
-    "mlat": 675,
-    "faa": 240,
-    "flarm": 22,
+    "ads-b": 15239,
+    "mlat": 750,
+    "faa": 195,
+    "flarm": 17,
     "estimated": 259,
-    "satellite": 1014,
-    "uat": 17,
-    "other": 158
+    "satellite": 988,
+    "uat": 53,
+    "other": 288
   }
 }
