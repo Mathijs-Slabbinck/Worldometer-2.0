@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T20:53:42.876Z",
+  "lastUpdated": "2026-12-16T09:25:19.577Z",
   "astronauts": {
     "count": 12,
     "people": [
@@ -78,10 +78,10 @@
     ]
   },
   "nextLaunch": {
-    "name": "Kinetica 1 | Unknown Payload",
+    "name": "Kinetica 1 | 2 satellites",
     "windowStart": "2026-12-16T03:11:00Z",
     "provider": "CAS Space",
-    "slug": "kinetica-1-unknown-payload",
+    "slug": "kinetica-1-2-satellites",
     "infoURLs": [],
     "vidURLs": []
   }
